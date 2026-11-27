@@ -19,16 +19,3 @@ composition and print/screen output.
 - **Colour.** Everything exports 8-bit sRGB, which is correct for screen and phone printing but is not a
   separated print workflow. Worth saying plainly: this is small-business artwork produced fast, not a
   brand-system deliverable.
-
-**Contact details, and why one file is missing here.** The higher-resolution pamphlet variant carries a phone
-number in its lower block. It was **left out of this folder** rather than blurred, on the owner's request that
-the client's contact details not sit in the open.
-
-That file is also the reason the check method changed. Full-image OCR on it reported **no** contact patterns at
-two page-segmentation settings. A **targeted crop of its bottom third** recovered the number and its WhatsApp
-label. So a clean OCR scan of an artwork file is not evidence of safety - stylised display type defeats it. The
-method used across this portfolio is now: full-image OCR **and** contact-zone crops **and** a look by eye.
-
-**Not claimed.** Print quantities, distribution, sales effect, and whether any version is still in use. The
-business is no longer trading; publication as portfolio material was agreed with the client before
-the work was packaged. [[TODO: owner to confirm the year, and the trim size if it was ever printed.]]
