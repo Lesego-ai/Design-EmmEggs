@@ -27,9 +27,6 @@ variants. Those originals are kept, untouched. What is published here is a resiz
 removed and the orphaned label covered - the number was never the design, and taking out a strip of page is
 the difference between showing a piece of work and hiding it.
 
-[[TODO: owner to confirm whether a contact-free masked crop of that second variant should be added, and the year
-of the work.]]
-
 ## Tools
 
 Adobe Illustrator (layout and vector work), Adobe Photoshop (raster composition and export), print-ready export
