@@ -22,8 +22,3 @@ All published files were resized (max 1400 px on the long edge), stripped of met
 | `Emmahs.png` | 1000 × 1000 px | Brand mark. |
 | `Profile Picture v1.png` | 2480 × 1813 px, 5.6 MB | Social profile layout. |
 | 2 × `.ai`, 1 × `.psd` | - | Editable masters, total folder 227 MB. Not published. |
-
-**Open question for the owner:** the print intent. The 3:4 raster at 2700 × 3632 does not correspond to A4 or
-Letter at 300 ppi, so it was likely a smaller trim (postcard/half-A4) exported at higher ppi, or a screen-first
-deliverable. [[TODO: owner to confirm the trim size it was printed at, and whether it ever went to print or stayed
-digital. Do not put a print claim on a CV until that is known.]]
