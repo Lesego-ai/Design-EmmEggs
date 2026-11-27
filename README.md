@@ -1,4 +1,4 @@
-# Emma's Eggs - design work
+# Emmah's Eggs - design work
 
 **[Live preview](https://lesego-ai.github.io/Design-EmmEggs/)**
 
