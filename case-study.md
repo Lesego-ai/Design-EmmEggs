@@ -1,4 +1,4 @@
-# Case study - Emma's Eggs
+# Case study - Emmah's Eggs
 
 **The job.** A small egg producer needed promotional artwork it could hand out and post: something that
 worked as a printed pamphlet and as a social profile presence, with the ordering route visible on it.
